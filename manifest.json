@@ -1,0 +1,29 @@
+{
+  "slug": "nuvemshop-b2b-cnpj-tax-rate-optimizer",
+  "name": "Nuvemshop B2B CNPJ-Tax-Rate-Optimizer",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • B2B Wholesale Automation",
+  "pitch_summary": "Automates the dynamic calculation of B2B pricing by validating CNPJ via Receita Federal, applying state-specific tax substitution (ICMS-ST) multipliers, and adjusting checkout totals based on customer tax profile to prevent margin erosion.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "validate_cnpj_modulo_11",
+    "calculate_tax_substitution_margin",
+    "apply_b2b_wholesale_tier"
+  ],
+  "sample_payload": {
+    "customer_cnpj": "12345678000199",
+    "customer_state": "SP",
+    "product_ncm": "8517.12.31",
+    "base_price": 1500.0,
+    "apply_ipi": true,
+    "wholesale_tier_id": "tier_gold_5",
+    "is_tax_exempt": false
+  },
+  "scopes": [
+    "read_products",
+    "write_products",
+    "read_orders",
+    "write_orders"
+  ],
+  "payment_url": "https://buy.stripe.com/14AcN7cwp5u2d4wbAn9MZ0M"
+}
